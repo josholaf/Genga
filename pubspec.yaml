@@ -74,19 +74,11 @@ flutter:
     - assets/images/app_logo.png
     - assets/images/app_icon.png
     - assets/images/app_icons/
-    - assets/images/developer_poster.jpg
-    - assets/videos/developer.mp4
-
-hooks:
+    - assets/imageshooks:
   user_defines:
     sqlite3:
       source:
         android: system
         default: sqlite3
-
-hooks:
-  user_defines:
-    sqlite3:
-      source: system
       name:
         android: sqlite
