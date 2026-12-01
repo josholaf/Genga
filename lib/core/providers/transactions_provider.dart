@@ -122,6 +122,17 @@ final categorySpentThisMonthProvider = Provider<Map<int, double>>(
       ref.watch(ledgerTotalsProvider.select((l) => l.categorySpentThisMonth)),
 );
 
+final totalBalanceProvider = Provider<double>(
+  (ref) => ref.watch(
+    ledgerTotalsProvider.select(
+      (l) => l.accounts.values.fold<double>(
+        0,
+        (total, account) => total + account.balance,
+      ),
+    ),
+  ),
+);
+
 final totalSpentThisMonthProvider = Provider<double>(
   (ref) => ref.watch(ledgerTotalsProvider.select((l) => l.spentThisMonth)),
 );
