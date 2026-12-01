@@ -74,7 +74,10 @@ flutter:
     - assets/images/app_logo.png
     - assets/images/app_icon.png
     - assets/images/app_icons/
-    - assets/imageshooks:
+    - assets/images/developer_poster.jpg
+    - assets/videos/developer.mp4
+
+hooks:
   user_defines:
     sqlite3:
       source:
