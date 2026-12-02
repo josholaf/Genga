@@ -77,11 +77,3 @@ flutter:
     - assets/images/developer_poster.jpg
     - assets/videos/developer.mp4
 
-hooks:
-  user_defines:
-    sqlite3:
-      source:
-        android: system
-        default: sqlite3
-      name:
-        android: sqlite
