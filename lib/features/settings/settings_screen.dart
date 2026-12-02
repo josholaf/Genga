@@ -213,6 +213,19 @@ class SettingsScreen extends ConsumerWidget {
             child: _Group(
               children: [
                 _IconRow(
+                  icon: AppIcons.wallet04,
+                  color: GengaColors.tintGray,
+                  label: 'About Genga',
+                  onTap: () => _showInfo(
+                    context,
+                    title: 'About Genga',
+                    lines: const [
+                      'Genga is a personal finance app that helps you manage your money with clarity. Track daily expenses, monitor mobile money transactions and fees, set budgets, and manage shared finances — all in one place.',
+                      'Designed to make everyday money management simpler and more organized.',
+                    ],
+                  ),
+                ),
+                _IconRow(
                   icon: AppIcons.sparkles,
                   color: GengaColors.tintGray,
                   label: "What's new",
