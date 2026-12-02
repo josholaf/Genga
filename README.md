@@ -1,112 +1,170 @@
 <div align="center">
 
-<img src="assets/images/app_logo.png" alt="Genga" width="96" />
+<img src="assets/images/app_logo.png" alt="Genga app icon" width="104" />
 
 # Genga
 
-**A calm, private money tracker built for mobile money.**
-Log spending in seconds, see where it went, and share a budget with the people you spend with.
+### Personal finance, made practical.
+
+Track everyday spending, mobile money fees, and shared budgets — all from one place.
+
+<p>
+  <a href="https://github.com/josholaf/Genga"><img src="https://img.shields.io/badge/platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Android and iOS" /></a>
+  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white" alt="Flutter" /></a>
+  <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white" alt="Dart" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="Apache 2.0 license" /></a>
+</p>
 
 </div>
 
-<br />
-
 <p align="center">
-  <img src="docs/screenshots/home.png" width="23%" alt="Home" />
-  <img src="docs/screenshots/add-transaction.png" width="23%" alt="Add transaction" />
-  <img src="docs/screenshots/analytics.png" width="23%" alt="Reports" />
-  <img src="docs/screenshots/settings.png" width="23%" alt="Settings" />
+  <img src="docs/screenshots/home.png" width="23%" alt="Genga home screen" />
+  <img src="docs/screenshots/add-transaction.png" width="23%" alt="Add a transaction" />
+  <img src="docs/screenshots/analytics.png" width="23%" alt="Spending analytics" />
+  <img src="docs/screenshots/settings.png" width="23%" alt="App settings" />
 </p>
+
+## Overview
+
+Genga is a mobile-first personal finance tracker designed around the way people manage money day to day. Keep track of cash, bank accounts, and mobile money wallets; record income and expenses; understand mobile money charges; and organise shared finances with separate spaces.
+
+The app is local-first: personal financial records are stored on the device using SQLite. Optional shared spaces can connect to the app's cloud backend for collaboration.
 
 ## Features
 
-### Your accounts, as a wallet
-Every account lives as a card in a wallet on the home screen, branded for MTN MoMo, Airtel Money, Bank of Kigali, Equity, I&M, NCBA and Access. See the balance, what you spent this month, and your latest transactions at a glance. A tap on the eye hides the numbers. The accounts screen stacks every card with your combined total; tap a card to edit it, or press and hold to correct its balance.
+### Wallet and account management
+- Keep multiple mobile money and bank accounts in one wallet.
+- View balances, monthly spending, and recent activity.
+- Hide balances when you need privacy.
+- Reconcile an account by adjusting its balance.
+
+### Fast transaction entry
+- Record expenses, income, and transfers.
+- Use the calculator-style amount keypad and category shortcuts.
+- Add notes, choose an account, and configure recurring transactions.
+- Preview the resulting account balance before saving.
+- Review, edit, or delete transaction details.
+
+### Mobile money support
+- Include applicable mobile money transaction fees in spending records.
+- View the fee alongside the original transaction.
+- Use USSD shortcuts to check supported wallet and bank balances.
+- Configure SMS-based transaction capture where supported by the device and automation setup.
+
+### Reports and export
+- Review weekly, monthly, and yearly activity.
+- Compare income, expenses, net totals, and fees.
+- Explore spending by category.
+- Export transaction records as CSV.
+
+### Spaces and shared finances
+- Separate personal, household, trip, or other budgets into spaces.
+- Switch between spaces without mixing their records.
+- Invite collaborators to supported shared spaces using a link or QR code.
+
+### Everyday tools
+- Schedule recurring transactions and reminders.
+- Customise the default categories.
+- Add a home-screen widget for balance and recent activity.
+- Pay contacts using supported device integrations.
+
+## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/accounts.png" width="28%" alt="Accounts" />
+  <img src="docs/screenshots/accounts.png" width="28%" alt="Wallet accounts" />
+  <img src="docs/screenshots/momo-fee.png" width="28%" alt="Mobile money fee prompt" />
+  <img src="docs/screenshots/transaction-detail.png" width="28%" alt="Transaction details" />
 </p>
-
-### Log a transaction in a few taps
-A calculator-style keypad, category chips and a single button. Choose expense, income or transfer, set the account, add a note, and make it recurring if it repeats. The screen tells you what will be left in the account before you save. Tap any transaction to see its details, edit it or delete it.
-
-### MoMo fees, handled
-When you spend from a mobile money account, Genga offers to include the network fee for that amount, so your balance matches what the provider actually took. The fee is shown on the transaction afterwards.
 
 <p align="center">
-  <img src="docs/screenshots/momo-fee.png" width="28%" alt="MoMo fee prompt" />
-  <img src="docs/screenshots/transaction-detail.png" width="28%" alt="Transaction detail" />
+  <img src="docs/screenshots/auto-capture.png" width="28%" alt="Automatic transaction capture setup" />
+  <img src="docs/screenshots/about.png" width="28%" alt="About Genga" />
 </p>
 
-### Reports that answer one question
-Week, month and year views show what you spent, your income, net, and fees, with a breakdown of where the money went by category. Export your transactions to CSV in one tap.
+## Technology
 
-### Spaces
-A space is a separate set of accounts and transactions: personal, household, a trip. Create as many as you need, switch between them from the home screen, and invite others by link or QR code.
-
-### Auto-capture MoMo
-Set up a Shortcut and an automation once. After that, when an MTN MoMo SMS arrives, Genga opens with the amount already filled in. You pick a category and save. The setup sheet walks you through each step and ticks them off as you go.
-
-<p align="center">
-  <img src="docs/screenshots/auto-capture.png" width="28%" alt="Auto-capture MoMo setup" />
-</p>
-
-### Made for the way you actually pay
-- Dial your MoMo or bank balance through USSD straight from the app
-- Pay a contact from the pay screen
-- Recurring transactions with reminders
-- 21 default categories, fully editable
-- Home screen widget with balance and recent activity
-- Local-first: your data is stored on the device in SQLite
-
-## About the developer
-
-Genga is built by Mukunzi in Kigali, Rwanda. The app has an about sheet in settings, if you want to say hi or buy a coffee.
-
-<p align="center">
-  <img src="docs/screenshots/about.png" width="28%" alt="About the developer" />
-</p>
-
-## Tech stack
-
-| Area | Choice |
+| Layer | Technology |
 | --- | --- |
-| Framework | Flutter, Dart 3 |
-| State | Riverpod |
+| Language | **Dart** |
+| Mobile framework | **Flutter** |
+| State management | Riverpod |
 | Navigation | go_router |
-| Storage | Drift on SQLite |
+| Local database | SQLite with Drift |
+| Preferences | shared_preferences |
 | Notifications | flutter_local_notifications |
-| Widgets | home_widget |
-| Sharing | share_plus, qr_flutter, app_links |
+| Home-screen widgets | home_widget |
+| QR codes | qr_flutter |
+| Deep links and sharing | app_links, share_plus |
+| Backend for shared spaces | Firebase Authentication and Cloud Firestore |
+| Build and dependency tooling | Flutter SDK, Dart Pub, build_runner |
 
-## Project structure
+## Architecture
 
-```
+The codebase is organised by application layer and feature:
+
+```text
 lib/
-  app/          theme, router, app shell
-  core/         database, models, providers, services
-  features/     home, transactions, analytics, pay, settings, onboarding
-  shared/       widgets, animations, icons, brands
+├── app/          # Application shell, theme, and routing
+├── core/         # Database, models, providers, and shared services
+├── features/     # Home, transactions, analytics, pay, settings, onboarding
+└── shared/       # Reusable widgets, animations, icons, and brand assets
 ```
+
+The app uses Riverpod for dependency and state management, go_router for navigation, and Drift as the persistence layer over SQLite.
 
 ## Getting started
 
-Prerequisites: Flutter SDK matching `sdk: ^3.13.2` in `pubspec.yaml`, plus Xcode for iOS or Android Studio for Android.
+### Requirements
+
+- Flutter SDK compatible with the constraint in `pubspec.yaml`
+- Dart SDK provided by Flutter
+- Android Studio or another configured Android toolchain
+- Xcode for iOS development (macOS only)
+
+### Clone and run
 
 ```bash
-git clone git@github.com:Prince-Mukunzi/Genga.git
+git clone https://github.com/josholaf/Genga.git
 cd Genga
 flutter pub get
 dart run build_runner build --delete-conflicting-outputs
 flutter run
 ```
 
-Run the tests:
+### Run tests
 
 ```bash
 flutter test
 ```
 
-## Status
+### Build an Android APK
 
-Genga is under active development. Product analytics and crash reporting are present in the code but switched off until keys are configured.
+```bash
+flutter build apk --release
+```
+
+The generated APK is available under `build/app/outputs/flutter-apk/`.
+
+## Project status
+
+Genga is under active development. Features, supported integrations, and platform behaviour may change between releases. The Android release should be tested on physical devices before wider distribution.
+
+## Contributing
+
+Contributions, bug reports, and focused suggestions are welcome.
+
+1. Check the existing issues before starting substantial work.
+2. Open an issue to discuss larger changes.
+3. Create a focused branch and keep changes scoped.
+4. Run `flutter test` before submitting a pull request.
+5. Include screenshots or reproduction steps for user-interface changes and bug fixes.
+
+Please do not include real financial information, account credentials, or private transaction data in issues or pull requests.
+
+## License
+
+Genga is distributed under the [Apache License 2.0](LICENSE).
+
+## Credits
+
+This repository is a fork of [Prince-Mukunzi/Genga](https://github.com/Prince-Mukunzi/Genga). See the upstream project for its original history and attribution.
